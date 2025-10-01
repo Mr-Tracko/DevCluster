@@ -1,5 +1,6 @@
 import React from 'react';
 import { Zap, ArrowLeft, Users, Target, Trophy, Award, ExternalLink, MessageSquare } from 'lucide-react';
+import CommunityNavbar from '../community_navbar';
 
 const DSACPPage = () => {
   const features = [
@@ -84,6 +85,8 @@ const DSACPPage = () => {
           </div>
         </div>
       </div>
+
+      <CommunityNavbar />
 
       <div className="max-w-7xl mx-auto px-6 py-12">
         {/* Hero Section */}

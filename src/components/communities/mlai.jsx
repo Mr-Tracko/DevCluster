@@ -1,5 +1,6 @@
 import React from 'react';
 import { Brain, ArrowLeft, Users, Target, Lightbulb, TrendingUp, ExternalLink, MessageSquare } from 'lucide-react';
+import CommunityNavbar from '../community_navbar';
 
 const MLAIPage = () => {
   const features = [
@@ -84,6 +85,8 @@ const MLAIPage = () => {
           </div>
         </div>
       </div>
+
+      <CommunityNavbar />
 
       <div className="max-w-7xl mx-auto px-6 py-12">
         {/* Hero Section */}

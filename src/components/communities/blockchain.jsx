@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link, ArrowLeft, Users, Rocket, Star, Award, ExternalLink, MessageSquare, Shield } from 'lucide-react';
+import CommunityNavbar from '../community_navbar';
 
 const BlockchainPage = () => {
   const features = [
@@ -84,6 +85,8 @@ const BlockchainPage = () => {
           </div>
         </div>
       </div>
+
+        <CommunityNavbar />
 
       <div className="max-w-7xl mx-auto px-6 py-12">
         {/* Hero Section */}

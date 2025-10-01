@@ -4,7 +4,7 @@ import { useNavigate } from 'react-router-dom';
 
 const CommunityPage = () => {
     const navigate = useNavigate();
-    const [showCommunities, setShowCommunities] = useState(false);
+    const [showCommunities, setShowCommunities] = useState(true);
     const [currentIndex, setCurrentIndex] = useState(0);
 
     const communities = [
@@ -19,7 +19,7 @@ const CommunityPage = () => {
             color: 'from-green-500 to-emerald-500',
             projects: ['E-commerce Platforms', 'Social Media Apps', 'Portfolio Websites', 'SaaS Applications'],
             skills: ['Frontend Development', 'Backend APIs', 'Database Design', 'DevOps', 'UI/UX Integration'],
-            routes : '/webdev'
+            routes: '/webdev'
         },
         {
             id: 'appdev',
@@ -32,7 +32,7 @@ const CommunityPage = () => {
             color: 'from-green-500 to-emerald-500',
             projects: ['Social Apps', 'Productivity Tools', 'Gaming Apps', 'Health & Fitness Apps'],
             skills: ['Cross-platform Development', 'Native Programming', 'App Store Optimization', 'Mobile UI/UX', 'Performance Optimization'],
-            routes : '/appdev'
+            routes: '/appdev'
         },
         {
             id: 'mlai',
@@ -45,7 +45,7 @@ const CommunityPage = () => {
             color: 'from-green-500 to-emerald-500',
             projects: ['Computer Vision Systems', 'NLP Applications', 'Recommendation Engines', 'Predictive Models'],
             skills: ['Deep Learning', 'Natural Language Processing', 'Computer Vision', 'Data Science', 'Model Deployment'],
-            routes : '/mlai'
+            routes: '/mlai'
         },
         {
             id: 'dsacp',
@@ -58,7 +58,7 @@ const CommunityPage = () => {
             color: 'from-green-500 to-emerald-500',
             projects: ['Contest Participation', 'Interview Prep', 'Algorithm Visualization', 'Coding Bootcamps'],
             skills: ['Algorithm Design', 'Problem Solving', 'Time Complexity Analysis', 'System Design', 'Mathematical Thinking'],
-            routes : '/dsa'
+            routes: '/dsa'
         },
         {
             id: 'blockchain',
@@ -71,7 +71,7 @@ const CommunityPage = () => {
             color: 'from-green-500 to-emerald-500',
             projects: ['DeFi Protocols', 'NFT Marketplaces', 'DAOs', 'Cryptocurrency Wallets'],
             skills: ['Smart Contract Development', 'Blockchain Architecture', 'Tokenomics', 'Security Auditing', 'DApp Development'],
-            routes : '/blockchain'
+            routes: '/blockchain'
         }
     ];
 
@@ -111,30 +111,6 @@ const CommunityPage = () => {
             title: 'Industry Exposure',
             description: 'Stay updated with industry trends and connect with professionals and alumni.',
             details: 'Bridge the gap between academic learning and real-world industry requirements.'
-        }
-    ];
-
-    const testimonials = [
-        {
-            name: "Sarah Chen",
-            role: "Final Year CS Student",
-            community: "Web Development",
-            quote: "Joining the Web Dev community transformed my coding journey. I went from struggling with basic HTML to building full-stack applications, all thanks to the collaborative learning environment.",
-            achievement: "Landed internship at Google"
-        },
-        {
-            name: "Rajesh Kumar",
-            role: "3rd Year IT Student",
-            community: "ML/AI",
-            quote: "The AI community here is incredible. Working on group projects helped me understand complex algorithms and land my dream internship in machine learning.",
-            achievement: "Published research paper"
-        },
-        {
-            name: "Emily Rodriguez",
-            role: "2nd Year CSE Student",
-            community: "DSA/CP",
-            quote: "The competitive programming community pushed me to excel. I improved my problem-solving skills tremendously and now consistently rank in top contests.",
-            achievement: "Expert on Codeforces"
         }
     ];
 
@@ -178,71 +154,43 @@ const CommunityPage = () => {
         }
         return result;
     };
-    
-    const visibleCommunities = getVisibleCommunities();
 
-    const stats = [
-        { number: "5000+", label: "Active Students" },
-        { number: "50+", label: "Weekly Events" },
-        { number: "200+", label: "Projects Completed" },
-        { number: "95%", label: "Placement Rate" }
-    ];
+    const visibleCommunities = getVisibleCommunities();
 
     return (
         <div className="min-h-screen bg-black text-white">
-            {/* Header */}
-            <div className="bg-gray-900 border-b border-gray-800">
-                <div className="max-w-7xl mx-auto px-6 py-4">
-                    <h1 className="text-2xl font-bold">DevCluster</h1>
-                </div>
-            </div>
 
             {/* Hero Section */}
-            <div className="max-w-7xl mx-auto px-6 py-20">
-                <div className="text-center mb-20">
-                    <h2 className="text-6xl font-bold mb-8 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent leading-tight">
-                        Unite. Learn. Excel.
+            <div className="max-w-7xl mx-auto px-6">
+                <div className="text-center mb-20 pt-10">
+                    <span className="text-7xl font-bold px-5 mb-8 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent leading-tight">
+                        Our
+                    </span>
+                    <span className="text-7xl font-bold mb-8 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent leading-tight">
+                        Communities
+                    </span>
+                    <h2 className="text-4xl font-bold mb-8 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent leading-tight">
+                        Unite - Learn - Code
                     </h2>
-                    <p className="text-2xl text-gray-300 max-w-4xl mx-auto leading-relaxed mb-8">
-                        Join the most vibrant tech communities in your college. Connect with passionate students,
-                        collaborate on groundbreaking projects, and accelerate your journey to becoming a tech leader.
+                    <p className="text-2xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
+                        Join the most vibrant tech communities in your college.
                     </p>
-                    <div className="flex justify-center space-x-8 text-lg text-gray-400">
-                        <span>🚀 Innovation Focused</span>
-                        <span>🤝 Peer-to-Peer Learning</span>
-                        <span>💼 Career Oriented</span>
+                    <p className="text-xl text-gray-300 max-w-4xl mx-auto leading-relaxed mb-8">
+                        Connect with passionate students, collaborate on groundbreaking projects, and accelerate your journey to becoming a tech leader.
+                    </p>
+                    <div className="flex justify-center space-x-12 text-lg text-gray-400">
+                        <span> Innovation Focused</span>
+                        <span> Peer-to-Peer Learning</span>
+                        <span> Career Oriented</span>
                     </div>
                 </div>
 
-                {/* Stats Section */}
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-8 mb-20">
-                    {stats.map((stat, index) => (
-                        <div key={index} className="text-center">
-                            <div className="text-4xl font-bold text-blue-400 mb-2">{stat.number}</div>
-                            <div className="text-gray-400">{stat.label}</div>
-                        </div>
-                    ))}
-                </div>
-
-                {/* Features Section */}
-                <div className="mb-20">
-                    <h3 className="text-4xl font-bold mb-12 text-center">What You Get</h3>
-                    <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-                        {features.map((feature, index) => (
-                            <div key={index} className="bg-gray-900 rounded-xl p-8 border border-gray-800 hover:border-gray-700 transition-all duration-300 hover:transform hover:scale-105">
-                                <div className="text-blue-400 mb-6">
-                                    {feature.icon}
-                                </div>
-                                <h4 className="text-xl font-semibold mb-4">{feature.title}</h4>
-                                <p className="text-gray-400">{feature.description}</p>
-                            </div>
-                        ))}
-                    </div>
-                </div>
 
                 {/* Benefits Section */}
                 <div className="mb-20">
-                    <h3 className="text-4xl font-bold mb-12 text-center">Why Join Our Communities?</h3>
+                    <h3 className="text-4xl text-center font-bold mb-8 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent leading-tight">
+                        Why Join Our Communities?
+                    </h3>
                     <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
                         {benefits.map((benefit, index) => (
                             <div key={index} className="bg-gray-900 rounded-xl p-8 border border-gray-800 hover:border-gray-700 transition-colors group">
@@ -257,92 +205,13 @@ const CommunityPage = () => {
                     </div>
                 </div>
 
-                {/* Detailed Why Join Section */}
-                <div className="bg-gray-900 rounded-2xl p-12 mb-20 border border-gray-800">
-                    <h3 className="text-4xl font-bold mb-12 text-center">Transform Your Academic Journey</h3>
-                    <div className="grid md:grid-cols-3 gap-12">
-                        <div>
-                            <h4 className="text-2xl font-semibold mb-6 text-blue-400">Academic Excellence</h4>
-                            <ul className="space-y-4 text-gray-300">
-                                <li className="flex items-start">
-                                    <ChevronRight className="w-5 h-5 text-blue-400 mt-1 mr-3 flex-shrink-0" />
-                                    <span>Get personalized help with assignments and projects from experienced seniors and peers</span>
-                                </li>
-                                <li className="flex items-start">
-                                    <ChevronRight className="w-5 h-5 text-blue-400 mt-1 mr-3 flex-shrink-0" />
-                                    <span>Access to exclusive study materials, notes, and resources shared by community members</span>
-                                </li>
-                                <li className="flex items-start">
-                                    <ChevronRight className="w-5 h-5 text-blue-400 mt-1 mr-3 flex-shrink-0" />
-                                    <span>Participate in study groups and collaborative learning sessions</span>
-                                </li>
-                                <li className="flex items-start">
-                                    <ChevronRight className="w-5 h-5 text-blue-400 mt-1 mr-3 flex-shrink-0" />
-                                    <span>Engage in technical discussions and knowledge-sharing sessions</span>
-                                </li>
-                            </ul>
-                        </div>
-                        <div>
-                            <h4 className="text-2xl font-semibold mb-6 text-purple-400">Professional Growth</h4>
-                            <ul className="space-y-4 text-gray-300">
-                                <li className="flex items-start">
-                                    <ChevronRight className="w-5 h-5 text-purple-400 mt-1 mr-3 flex-shrink-0" />
-                                    <span>Build a strong professional network within your college and beyond</span>
-                                </li>
-                                <li className="flex items-start">
-                                    <ChevronRight className="w-5 h-5 text-purple-400 mt-1 mr-3 flex-shrink-0" />
-                                    <span>Get early access to internship and job opportunities through alumni connections</span>
-                                </li>
-                                <li className="flex items-start">
-                                    <ChevronRight className="w-5 h-5 text-purple-400 mt-1 mr-3 flex-shrink-0" />
-                                    <span>Receive mentorship from industry professionals and successful alumni</span>
-                                </li>
-                                <li className="flex items-start">
-                                    <ChevronRight className="w-5 h-5 text-purple-400 mt-1 mr-3 flex-shrink-0" />
-                                    <span>Develop leadership skills by organizing events and managing projects</span>
-                                </li>
-                            </ul>
-                        </div>
-                        <div>
-                            <h4 className="text-2xl font-semibold mb-6 text-green-400">Innovation & Impact</h4>
-                            <ul className="space-y-4 text-gray-300">
-                                <li className="flex items-start">
-                                    <ChevronRight className="w-5 h-5 text-green-400 mt-1 mr-3 flex-shrink-0" />
-                                    <span>Collaborate on cutting-edge research projects and innovative solutions</span>
-                                </li>
-                                <li className="flex items-start">
-                                    <ChevronRight className="w-5 h-5 text-green-400 mt-1 mr-3 flex-shrink-0" />
-                                    <span>Participate in hackathons and coding competitions as a team</span>
-                                </li>
-                                <li className="flex items-start">
-                                    <ChevronRight className="w-5 h-5 text-green-400 mt-1 mr-3 flex-shrink-0" />
-                                    <span>Launch startup ideas with passionate and skilled co-founders</span>
-                                </li>
-                                <li className="flex items-start">
-                                    <ChevronRight className="w-5 h-5 text-green-400 mt-1 mr-3 flex-shrink-0" />
-                                    <span>Contribute to open-source projects and build your developer portfolio</span>
-                                </li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                {/* CTA Button */}
-                <div className="text-center mb-16">
-                    <button
-                        onClick={() => setShowCommunities(!showCommunities)}
-                        className="bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 hover:from-blue-700 hover:via-purple-700 hover:to-pink-700 text-white font-bold py-6 px-12 rounded-xl text-xl transition-all duration-300 transform hover:scale-105 shadow-2xl hover:shadow-3xl"
-                    >
-                        {showCommunities ? 'Hide Communities' : 'Explore Communities'}
-                        <ChevronRight className={`w-6 h-6 ml-3 inline transform transition-transform ${showCommunities ? 'rotate-90' : ''}`} />
-                    </button>
-                    <p className="text-gray-400 mt-4">Choose your path to tech excellence</p>
-                </div>
 
                 {/* Communities Carousel */}
                 {showCommunities && (
                     <div className="space-y-12 animate-in">
-                        <h3 className="text-4xl font-bold text-center mb-12">Our Communities</h3>
+                        <h3 className="text-5xl text-center font-bold mb-8 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent leading-tight">
+                            Our Communities
+                        </h3>
 
                         {/* Desktop View - 3 communities */}
                         <div className="hidden lg:block relative">
@@ -360,7 +229,7 @@ const CommunityPage = () => {
                                     {visibleCommunities.map((community, index) => (
                                         <div
                                             key={`${community.id}-${currentIndex}-${index}`}
-                                            className="bg-gray-900 rounded-2xl p-6 border border-gray-800 hover:border-gray-700 transition-all duration-300 hover:transform hover:scale-105"
+                                            className="bg-gray-900 rounded-2xl p-6 border border-gray-800 hover:border-gray-700 transition-all duration-300 hover:transform hover:scale-105 flex flex-col"
                                         >
                                             <div className="flex flex-col items-center mb-6">
                                                 <div className={`w-16 h-16 rounded-xl bg-gradient-to-r ${community.color} flex items-center justify-center text-white mb-4`}>
@@ -388,13 +257,13 @@ const CommunityPage = () => {
                                                 </div>
                                             </div>
 
-                                            <div className="flex items-center justify-between">
+                                            <div className="flex items-center justify-between mt-auto">
                                                 <div className="flex items-center space-x-2 text-xs text-gray-500">
                                                     <MessageSquare className="w-3 h-3" />
                                                     <Calendar className="w-3 h-3" />
                                                 </div>
                                                 <button className={`px-4 py-2 bg-gradient-to-r ${community.color} text-white text-sm font-semibold rounded-lg hover:opacity-90 transition-all transform hover:scale-105 shadow-lg`}
-                                                onClick={() => {navigate(community.routes)}}>
+                                                    onClick={() => { navigate(community.routes) }}>
                                                     Join Now
                                                 </button>
                                             </div>
